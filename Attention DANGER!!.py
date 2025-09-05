@@ -1,0 +1,20 @@
+from tkinter import *
+window=Tk()
+window.title("Attention DANGER!!")
+window.configure(bg="pink", width=1000, height=200)
+message=Label(window, text="Ne surtout pas appuyer sur le boutton ...")
+message.place(x=20,y=0)
+message.config(bg='pink', fg='red', font=('times', 25, 'bold'))
+def BOOMmessage(): #la fonction de message bomb
+ boom=Label(window, text='BOOM!!!')
+ boom.place(x=20,y=0)
+ boom.config(bg='pink', fg='black', font=('times', 125, 'bold'))
+def quitter(): #la fonction pour quitter la fenetre
+    window.destroy()
+buttonDesamorcer=Button(window, text='Désamorcer', command=quitter)
+buttonDesamorcer.place(x=900,y=150)
+buttonDesamorcer.configure(bg='green')
+buttonDanger=Button(window, text='Boutton', command=BOOMmessage)
+buttonDanger.place(x=50,y=50)
+buttonDanger.configure(bg='red', width=20, height=5)
+window.mainloop()
